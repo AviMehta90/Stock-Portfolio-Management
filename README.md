@@ -13,7 +13,7 @@ This is a Stock Portfolio Management Application implemented in Java using the S
 - **Transaction Recording**: Users can record buy or sell transactions for stocks, including the stock symbol, transaction type, quantity, price, and timestamp.
 
 
-## Getting Started
+## Guidelines
 
 To run the Stock Portfolio Management Application, you'll need to set up a PostgreSQL database and configure the application. The following configuration settings can be found in the `application.properties` file:
 
